@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_text_to_ascii"
+        android:title="Text → ASCII"
+        android:icon="@drawable/ascii" />
+
+    <item
+        android:id="@+id/nav_ascii_to_text"
+        android:title="ASCII → Text"
+        android:icon="@drawable/text" />
+
+    <item
+        android:id="@+id/nav_text_to_unicode"
+        android:title="Text → Unicode"
+        android:icon="@drawable/uni" />
+
+    <item
+        android:id="@+id/nav_unicode_to_text"
+        android:title="Unicode → Text"
+        android:icon="@drawable/text" />
+
+</menu>
